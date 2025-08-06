@@ -1,0 +1,16 @@
+Subject: Your Account Has Been Suspended
+From: support@paypa1.com
+
+Dear Customer,
+
+We noticed unusual activity in your PayPal account. To restore access, please verify your identity immediately.
+
+Click the link below:
+http://paypa1-verify-login.info
+
+Failure to respond within 24 hours will result in permanent suspension of your account.
+
+Thank you,
+PayPal Security Team
+
+Attachment: Security_Verification_Form.exe
